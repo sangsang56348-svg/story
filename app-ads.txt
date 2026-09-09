@@ -1,9 +1,5 @@
 google.com, pub-6644126922739341, DIRECT, f08c47fec0942fa0
 
-google.com, pub-6644126922739341, DIRECT, f08c47fec0942fa0
-
-
-
 # KIDOZ SDK Publishers
 kidoz.net, 15857, DIRECT, a109366414b7335e
 inventorypartnerdomain=kidoz.net
