@@ -13,12 +13,13 @@
 
 앱의 진행 상황(예: Day 진행도, 이용 기록 등)은 모두 이용자의 기기 내부에만 저장되며, 외부로 전송되지 않습니다. 앱을 삭제하면 저장된 데이터도 함께 삭제됩니다.
 
-2. 광고 서비스 (Google AdMob 및 Kidoz SDK)
+3. 광고 서비스 (Google AdMob 및 Kidoz SDK)
 
-• 14.0 이상:광고를 제공하지 않으며 광고 SDK를 포함하지 않습니다.
-• 이전 버전에는 Google AdMob SDK가 포함되어 있어, 광고 요청 과정에서 기기 정보 등이 Google에 전달되었을 수 있습니다. 
-  자세한 내용: https://policies.google.com/privacy
-
+• 1.4 버전 이상: 광고를 제공하지 않으며 광고 SDK를 포함하지 않습니다.
+• 이전 버전: Google AdMob SDK 및 Kidoz SDK가 포함되어 있어, 광고 요청 과정에서 기기 정보 등이 Google 또는 Kidoz에 전달되었을 수 있습니다.
+  - Google 개인정보처리방침: https://policies.google.com/privacy
+  - Kidoz 개인정보처리방침: https://www.kidoz.net/privacy-policy
+    
 3. 정보의 제3자 제공
 
 본 앱은 이용자의 개인정보를 직접 수집하지 않으므로 원칙적으로 제3자에게 제공할 정보가 없습니다. 이전 버전의 광고 관련 처리는 제3항을 따릅니다.
